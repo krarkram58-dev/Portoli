@@ -1,0 +1,1640 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيرة الإمام المهدي (عج) - موقع تعريفي شامل</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS الرئيسي - جميع الأنماط في مكان واحد */
+        :root {
+            /* Color Palette - Modern Dark Theme */
+            --primary: #0a192f;
+            --primary-light: #112240;
+            --primary-lighter: #233554;
+            --secondary: #64ffda;
+            --secondary-light: #8affdf;
+            --accent: #ff6b6b;
+            --accent-light: #ff8e8e;
+            --light: #ccd6f6;
+            --lighter: #e6f1ff;
+            --dark: #020c1b;
+            --dark-light: #0a192f;
+            --text: #8892b0;
+            --text-light: #a8b2d1;
+            --text-lighter: #ccd6f6;
+            
+            /* Gradients */
+            --gradient-primary: linear-gradient(135deg, #0a192f 0%, #112240 100%);
+            --gradient-secondary: linear-gradient(135deg, #64ffda 0%, #8affdf 100%);
+            --gradient-accent: linear-gradient(135deg, #ff6b6b 0%, #ff8e8e 100%);
+            --gradient-dark: linear-gradient(135deg, #020c1b 0%, #0a192f 100%);
+            --gradient-card: linear-gradient(145deg, #112240 0%, #0a192f 100%);
+            
+            /* Shadows */
+            --shadow: 0 10px 30px rgba(2, 12, 27, 0.7);
+            --shadow-hover: 0 20px 40px rgba(2, 12, 27, 0.9);
+            --shadow-light: 0 5px 15px rgba(100, 255, 218, 0.1);
+            --shadow-card: 0 8px 30px rgba(2, 12, 27, 0.5);
+            
+            /* Border Radius */
+            --radius: 16px;
+            --radius-small: 8px;
+            --radius-large: 24px;
+            
+            /* Transitions */
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+            --transition-fast: all 0.3s ease;
+            
+            /* Spacing */
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 2rem;
+            --space-lg: 3rem;
+            --space-xl: 4rem;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--dark);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+            font-weight: 400;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(100, 255, 218, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 107, 107, 0.05) 0%, transparent 50%);
+            background-attachment: fixed;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'El Messiri', serif;
+            font-weight: 700;
+            color: var(--text-lighter);
+            line-height: 1.3;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+        }
+
+        .section-padding {
+            padding: var(--space-xl) 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.8rem;
+            margin-bottom: var(--space-md);
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-secondary);
+            bottom: -12px;
+            right: 50%;
+            transform: translateX(50%);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: var(--text-light);
+            font-size: 1.15rem;
+            max-width: 700px;
+            margin: var(--space-lg) auto 0;
+        }
+
+        .btn {
+            padding: var(--space-sm) var(--space-lg);
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-sm);
+            justify-content: center;
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 0;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .btn:hover::before {
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: var(--gradient-secondary);
+            color: var(--dark);
+            box-shadow: var(--shadow-light);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(100, 255, 218, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--secondary);
+            border: 2px solid var(--secondary);
+        }
+
+        .btn-outline:hover {
+            background: rgba(100, 255, 218, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .btn-lg {
+            padding: var(--space-md) var(--space-xl);
+            font-size: 1.1rem;
+        }
+
+        /* Header Styles */
+        header {
+            background: rgba(10, 25, 47, 0.95);
+            backdrop-filter: blur(15px);
+            color: var(--text-lighter);
+            padding: 1.2rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+            border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+        }
+
+        .logo-icon {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.2));
+            animation: float 3s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .logo-text h1 {
+            font-size: 1.8rem;
+            color: var(--text-lighter);
+            margin-bottom: 5px;
+            line-height: 1.2;
+        }
+
+        .logo-text p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            color: var(--text-light);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: var(--space-lg);
+        }
+
+        .nav-link {
+            color: var(--text-light);
+            font-weight: 500;
+            font-size: 1.05rem;
+            position: relative;
+            padding: 8px 0;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--secondary);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            right: 0;
+            background-color: var(--secondary);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-lighter);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn:hover {
+            color: var(--secondary);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 180px 0 120px;
+            background: var(--gradient-primary);
+            color: var(--text-lighter);
+            position: relative;
+            overflow: hidden;
+            margin-top: 80px;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(100, 255, 218, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 107, 107, 0.1) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-title {
+            font-size: 3.2rem;
+            margin-bottom: var(--space-md);
+            color: var(--text-lighter);
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: var(--space-xl);
+            opacity: 0.9;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+            color: var(--text-light);
+            font-weight: 300;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: var(--space-md);
+            justify-content: center;
+        }
+
+        /* Categories Section */
+        .categories {
+            background: var(--dark);
+            position: relative;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: var(--space-lg);
+        }
+
+        .category-card {
+            background: var(--gradient-card);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-card);
+            transition: var(--transition);
+            position: relative;
+            height: 320px;
+            display: flex;
+            flex-direction: column;
+            opacity: 0;
+            transform: translateY(30px);
+            border: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        .category-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(100, 255, 218, 0.3);
+        }
+
+        .category-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-secondary);
+        }
+
+        .category-icon {
+            height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.5rem;
+            color: var(--secondary);
+            background: linear-gradient(to bottom, rgba(100, 255, 218, 0.05), transparent);
+            transition: var(--transition);
+        }
+
+        .category-card:hover .category-icon {
+            transform: scale(1.1);
+        }
+
+        .category-content {
+            padding: var(--space-lg);
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .category-content h3 {
+            font-size: 1.6rem;
+            margin-bottom: var(--space-sm);
+            color: var(--text-lighter);
+        }
+
+        .category-content p {
+            color: var(--text-light);
+            font-size: 1rem;
+            margin-bottom: var(--space-md);
+            flex-grow: 1;
+            line-height: 1.6;
+        }
+
+        .category-btn {
+            align-self: flex-start;
+            padding: var(--space-sm) var(--space-lg);
+            background: rgba(100, 255, 218, 0.1);
+            color: var(--secondary);
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-sm);
+            border: 1px solid rgba(100, 255, 218, 0.2);
+        }
+
+        .category-btn:hover {
+            background: rgba(100, 255, 218, 0.2);
+            transform: translateX(5px);
+        }
+
+        /* About Section */
+        .about {
+            background: var(--gradient-dark);
+            position: relative;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 90% 10%, rgba(255, 107, 107, 0.05) 0%, transparent 50%);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl);
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 500px;
+            background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        .about-image i {
+            font-size: 10rem;
+            color: rgba(100, 255, 218, 0.1);
+        }
+
+        .about-text h3 {
+            font-size: 2.2rem;
+            margin-bottom: var(--space-md);
+            color: var(--text-lighter);
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: var(--space-md);
+            line-height: 1.8;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-md);
+            margin-top: var(--space-lg);
+        }
+
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-sm);
+            padding: var(--space-md);
+            background: rgba(100, 255, 218, 0.05);
+            border-radius: var(--radius-small);
+            border: 1px solid rgba(100, 255, 218, 0.1);
+            transition: var(--transition);
+        }
+
+        .feature:hover {
+            transform: translateY(-5px);
+            background: rgba(100, 255, 218, 0.1);
+        }
+
+        .feature i {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            margin-top: 5px;
+        }
+
+        .feature h4 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            color: var(--text-lighter);
+        }
+
+        .feature p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        /* Developer Section */
+        .developer {
+            background: var(--gradient-primary);
+            color: var(--text-lighter);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .developer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 70% 30%, rgba(100, 255, 218, 0.1) 0%, transparent 50%);
+        }
+
+        .developer .section-title h2 {
+            color: var(--text-lighter);
+        }
+
+        .developer .section-title h2::after {
+            background: var(--gradient-secondary);
+        }
+
+        .developer .section-title p {
+            color: var(--text-light);
+        }
+
+        .developer-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl);
+            align-items: center;
+        }
+
+        .developer-info {
+            padding: var(--space-xl);
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        .developer-info h3 {
+            font-size: 2rem;
+            margin-bottom: var(--space-md);
+            color: var(--text-lighter);
+        }
+
+        .developer-info p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: var(--space-md);
+            line-height: 1.8;
+        }
+
+        .developer-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-md);
+            margin-top: var(--space-xl);
+        }
+
+        .stat {
+            text-align: center;
+            padding: var(--space-lg);
+            background: rgba(100, 255, 218, 0.05);
+            border-radius: var(--radius);
+            border: 1px solid rgba(100, 255, 218, 0.1);
+            transition: var(--transition);
+        }
+
+        .stat:hover {
+            transform: translateY(-5px);
+            background: rgba(100, 255, 218, 0.1);
+        }
+
+        .stat i {
+            font-size: 2rem;
+            color: var(--secondary);
+            margin-bottom: var(--space-sm);
+        }
+
+        .stat h4 {
+            font-size: 2.2rem;
+            color: var(--text-lighter);
+            margin-bottom: 5px;
+        }
+
+        .stat p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        .developer-image {
+            position: relative;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 500px;
+            background: linear-gradient(135deg, rgba(100, 255, 218, 0.1) 0%, rgba(138, 255, 223, 0.1) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        .developer-image i {
+            font-size: 10rem;
+            color: rgba(100, 255, 218, 0.1);
+        }
+
+        .social-links {
+            display: flex;
+            gap: var(--space-sm);
+            margin-top: var(--space-md);
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(100, 255, 218, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-lighter);
+            transition: var(--transition);
+            border: 1px solid rgba(100, 255, 218, 0.2);
+        }
+
+        .social-link:hover {
+            background: var(--secondary);
+            color: var(--dark);
+            transform: translateY(-5px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--gradient-primary);
+            color: var(--text-light);
+            padding: var(--space-xl) 0 var(--space-lg);
+            border-top: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-xl);
+            margin-bottom: var(--space-xl);
+        }
+
+        .footer-logo {
+            font-size: 2.8rem;
+            color: var(--secondary);
+            margin-bottom: var(--space-md);
+        }
+
+        .footer-text {
+            opacity: 0.8;
+            line-height: 1.8;
+            max-width: 300px;
+            font-size: 1rem;
+        }
+
+        .footer-links h3 {
+            color: var(--text-lighter);
+            font-size: 1.4rem;
+            margin-bottom: var(--space-lg);
+            position: relative;
+            padding-bottom: var(--space-sm);
+        }
+
+        .footer-links h3::after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background: var(--gradient-secondary);
+            bottom: 0;
+            right: 0;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: var(--space-sm);
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            transition: var(--transition-fast);
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            font-size: 1rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+            transform: translateX(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: var(--space-lg);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text);
+            font-size: 0.95rem;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(2, 12, 27, 0.95);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background: var(--gradient-card);
+            max-width: 900px;
+            margin: 50px auto;
+            border-radius: var(--radius);
+            overflow: hidden;
+            position: relative;
+            border: 1px solid rgba(100, 255, 218, 0.1);
+            animation: modalSlideUp 0.5s ease-out;
+        }
+
+        @keyframes modalSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            background: var(--gradient-primary);
+            color: var(--text-lighter);
+            padding: var(--space-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        .modal-header h2 {
+            color: var(--text-lighter);
+            font-size: 2rem;
+        }
+
+        .close-modal {
+            background: rgba(100, 255, 218, 0.1);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1.3rem;
+            border: 1px solid rgba(100, 255, 218, 0.2);
+        }
+
+        .close-modal:hover {
+            background: rgba(100, 255, 218, 0.2);
+            transform: rotate(90deg);
+        }
+
+        .modal-body {
+            padding: var(--space-xl);
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .about-content,
+            .developer-content {
+                grid-template-columns: 1fr;
+                gap: var(--space-lg);
+            }
+            
+            .about-image,
+            .developer-image {
+                height: 400px;
+                order: -1;
+            }
+            
+            .developer-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                right: 0;
+                width: 100%;
+                background: rgba(10, 25, 47, 0.98);
+                flex-direction: column;
+                padding: var(--space-md);
+                gap: var(--space-sm);
+                border-top: 1px solid rgba(100, 255, 218, 0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .categories-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .developer-stats {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero {
+                padding: 150px 0 100px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .category-card {
+                height: auto;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: var(--space-lg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-star-of-david"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>سيرة الإمام المهدي (عج)</h1>
+                    <p>موقع تعريفي شامل عن حياة الإمام المنتظر</p>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active"><i class="fas fa-home"></i> الرئيسية</a>
+                <a href="#categories" class="nav-link"><i class="fas fa-th-large"></i> الأقسام</a>
+                <a href="#about" class="nav-link"><i class="fas fa-info-circle"></i> عن الموقع</a>
+                <a href="#developer" class="nav-link"><i class="fas fa-code"></i> عن المطور</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2 class="hero-title">الإمام المهدي (عج)<br><span style="color: var(--secondary);">مُصلِحُ العَالَمِ ونُورُ العَدْلِ الإِلَهِيّ</span></h2>
+            <p class="hero-subtitle">موقع تعريفي شامل يقدم سيرة حياة الإمام المهدي المنتظر (عج) بأسلوب عصري وجذاب، مع تقسيم المحتوى إلى أقسام منظمة تسهل الوصول إلى المعلومات بشكل سلس ومبسط</p>
+            <div class="hero-btns">
+                <a href="#categories" class="btn btn-primary btn-lg">
+                    <i class="fas fa-compass"></i> استكشف الأقسام
+                </a>
+                <a href="#about" class="btn btn-outline btn-lg">
+                    <i class="fas fa-play-circle"></i> شاهد المقدمة
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories section-padding" id="categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>أقسام السيرة الذاتية</h2>
+                <p>اختر أحد الأقسام التالية للتعرف على تفاصيل سيرة الإمام المهدي (عج) بشكل منظم ومبسط مع واجهة تفاعلية حديثة</p>
+            </div>
+            
+            <div class="categories-grid" id="categories-grid">
+                <!-- سيتم ملؤها بالجافاسكريبت -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>عن الموقع</h2>
+                <p>تعرف على أهداف الموقع ومميزاته والغرض من إنشائه</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <i class="fas fa-mosque"></i>
+                </div>
+                <div class="about-text">
+                    <h3>موقع سيرة الإمام المهدي (عج)</h3>
+                    <p>موقع تعريفي شامل يهدف إلى تقديم سيرة حياة الإمام المهدي المنتظر (عج) بشكل منظم وجذاب للقارئ المعاصر، مع الالتزام بالموثوقية والدقة في نقل المعلومات من المصادر المعتبرة.</p>
+                    <p>يتميز الموقع بواجهة مستخدم حديثة وتجربة تصفح سلسة، مع تقسيم المحتوى إلى أقسام متخصصة تسهل الوصول إلى المعلومة المطلوبة دون تعقيد.</p>
+                    
+                    <div class="about-features" id="about-features">
+                        <!-- سيتم ملؤها بالجافاسكريبت -->
+                    </div>
+                    
+                    <a href="#categories" class="btn btn-primary" style="margin-top: 30px;">
+                        <i class="fas fa-book-open"></i> ابدأ الاستكشاف
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer Section -->
+    <section class="developer section-padding" id="developer">
+        <div class="container">
+            <div class="section-title">
+                <h2>عن المطور</h2>
+                <p>تعرف على مطور الموقع ومهاراته وخبراته</p>
+            </div>
+            
+            <div class="developer-content">
+                <div class="developer-info">
+                    <h3>مطور الويب والتصميم</h3>
+                    <p>مطور ويب متخصص في إنشاء مواقع إلكترونية عصرية وتطبيقات ويب تفاعلية مع التركيز على تجربة المستخدم والتصميم الجذاب.</p>
+                    <p>أمتلك خبرة واسعة في تطوير واجهات المستخدم الحديثة باستخدام أحدث تقنيات الويب مثل HTML5, CSS3, JavaScript، وأطر العمل الحديثة.</p>
+                    
+                    <div class="developer-stats" id="developer-stats">
+                        <!-- سيتم ملؤها بالجافاسكريبت -->
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com" class="social-link" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://behance.net" class="social-link" target="_blank">
+                            <i class="fab fa-behance"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="developer-image">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-star-of-david"></i>
+                    </div>
+                    <p class="footer-text">موقع تعريفي شامل عن حياة الإمام المهدي المنتظر (عج) يهدف إلى تقديم المعلومات بطريقة منظمة وجذابة للمهتمين بسيرة آخر الأئمة.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>الأقسام الرئيسية</h3>
+                    <ul id="footer-sections">
+                        <!-- سيتم ملؤها بالجافاسكريبت -->
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-arrow-left"></i> الرئيسية</a></li>
+                        <li><a href="#categories"><i class="fas fa-arrow-left"></i> جميع الأقسام</a></li>
+                        <li><a href="#about"><i class="fas fa-arrow-left"></i> عن الموقع</a></li>
+                        <li><a href="#developer"><i class="fas fa-arrow-left"></i> عن المطور</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© <span id="current-year"></span> موقع سيرة الإمام المهدي (عج). جميع الحقوق محفوظة.</p>
+                <p style="margin-top: 10px; font-size: 0.85rem;">تم التصميم والبرمجة بأحدث تقنيات الويب</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">عنوان القسم</h2>
+                <div class="close-modal" id="close-modal">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <p>سيتم تحميل محتوى القسم هنا...</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // البيانات
+        const categoriesData = [
+            {
+                id: 'birth',
+                title: 'الميلاد والنسب الشريف',
+                icon: 'fas fa-baby-carriage',
+                description: 'تفاصيل ولادة الإمام المهدي (عج) ونسبه الشريف الذي ينتهي إلى رسول الله (ص) مع معلومات دقيقة عن والديه وأجداده',
+                modalContent: `
+                    <div class="modal-section">
+                        <h3><i class="fas fa-baby"></i> ولادة الإمام المهدي (عج)</h3>
+                        <p>ولد الإمام محمد بن الحسن المهدي (عج) في فجر يوم الجمعة، الخامس عشر من شعبان سنة 255 هـ في مدينة سامراء. وقد ولد سراً بسبب الظروف السياسية الصعبة التي فرضها حكام بني العباس الذين كانوا يخشون من ولادة الموعود المنتظر.</p>
+                        
+                        <div style="background: rgba(100, 255, 218, 0.1); border-right: 4px solid var(--secondary); padding: 20px; border-radius: 8px; margin: 20px 0;">
+                            <p style="display: flex; align-items: flex-start; gap: 15px; margin: 0; font-style: italic; color: var(--text-lighter);">
+                                <i class="fas fa-quote-right" style="color: var(--secondary);"></i>
+                                والدة الإمام المهدي (عج) هي السيدة نرجس (ع) وهي من أحفاد قياصرة الروم، وقد أسلمت على يد الإمام العسكري (ع) وتزوجها فأعطاها الله تعالى شرف أن تكون أم الإمام المنتظر (عج).
+                            </p>
+                        </div>
+                        
+                        <h3><i class="fas fa-sitemap"></i> النسب الشريف</h3>
+                        <ul>
+                            <li><strong>الأب:</strong> الإمام الحسن العسكري (ع) الإمام الحادي عشر لأهل البيت</li>
+                            <li><strong>الجد:</strong> الإمام علي الهادي (ع) الإمام العاشر لأهل البيت</li>
+                            <li><strong>الأم:</strong> السيدة نرجس (ع) وهي من أصل رومي</li>
+                            <li><strong>النسب:</strong> ينتهي نسبه إلى الإمام الحسين (ع) ثم الإمام علي (ع) وفاطمة الزهراء (ع)</li>
+                        </ul>
+                        
+                        <h3><i class="fas fa-signature"></i> الأسماء والكنى</h3>
+                        <ul>
+                            <li><strong>الاسم:</strong> محمد (وهو اسم جده رسول الله صلى الله عليه وآله)</li>
+                            <li><strong>الكنية:</strong> أبو القاسم</li>
+                            <li><strong>الألقاب:</strong> المهدي، المنتظر، الحجة، صاحب الزمان، القائم، الباقي</li>
+                        </ul>
+                    </div>
+                `
+            },
+            {
+                id: 'minor-occultation',
+                title: 'الغيبة الصغرى',
+                icon: 'fas fa-cloud-sun',
+                description: 'فترة الغيبة الصغرى التي استمرت 69 عاماً ووكلاؤه الأربعة (ع) مع تفاصيل اتصاله بشيعته عبر السفراء الخاصين',
+                modalContent: `
+                    <div class="modal-section">
+                        <h3><i class="fas fa-history"></i> فترة الغيبة الصغرى</h3>
+                        <p>استمرت الغيبة الصغرى لمدة 69 عاماً (من سنة 260 هـ إلى سنة 329 هـ). وكانت هذه الفترة بمثابة مرحلة انتقالية لتأهيل الأمة لقبول فكرة الغيبة الكبرى وتربية شيعته على فكرة الانتظار.</p>
+                        
+                        <h3><i class="fas fa-user-friends"></i> وكلاء الإمام (عج) الأربعة</h3>
+                        <p>كان الإمام المهدي (عج) يتصل بشيعته خلال الغيبة الصغرى عبر أربعة وكلاء خاصين هم:</p>
+                        <ul>
+                            <li><strong>عثمان بن سعيد العمري</strong> (توفي 280 هـ): أول السفراء وكان وكيلاً للإمام الهادي والعسكري أيضاً</li>
+                            <li><strong>محمد بن عثمان العمري</strong> (توفي 305 هـ): ابن الوكيل الأول واستمر في السفارة 40 عاماً</li>
+                            <li><strong>الحسين بن روح النوبختي</strong> (توفي 326 هـ): من أكابر العلماء والفقهاء في بغداد</li>
+                            <li><strong>علي بن محمد السمري</strong> (توفي 329 هـ): آخر السفراء وتوفي بعد أن أعلن انتهاء فترة السفارة</li>
+                        </ul>
+                        
+                        <div style="background: rgba(100, 255, 218, 0.1); border-right: 4px solid var(--secondary); padding: 20px; border-radius: 8px; margin: 20px 0;">
+                            <p style="display: flex; align-items: flex-start; gap: 15px; margin: 0; font-style: italic; color: var(--text-lighter);">
+                                <i class="fas fa-quote-right" style="color: var(--secondary);"></i>
+                                كانت مهمة السفراء الأربعة نقل أسئلة الشيعة إلى الإمام (عج) وإيصال أجوبته إليهم، وجمع الحقوق الشرعية، وحل المشاكل الفقهية والعقائدية التي تواجه الشيعة.
+                            </p>
+                        </div>
+                        
+                        <h3><i class="fas fa-envelope"></i> التوقيعات الشريفة</h3>
+                        <p>كان الإمام المهدي (عج) يرسل توقيعات (رسائل) عبر سفرائه إلى شيعته للرد على استفساراتهم وتوجيههم في القضايا المختلفة. وقد جمعت هذه التوقيعات في كتب خاصة وأصبحت مصدراً هاماً للفقه والعقيدة.</p>
+                    </div>
+                `
+            },
+            {
+                id: 'major-occultation',
+                title: 'الغيبة الكبرى',
+                icon: 'fas fa-cloud-moon',
+                description: 'فترة الغيبة الكبرى التي بدأت سنة 329 هـ ودور الفقهاء في زمن الغيبة وحكمة هذه الغيبة الطويلة',
+                modalContent: `
+                    <div class="modal-section">
+                        <h3><i class="fas fa-clock"></i> بداية الغيبة الكبرى</h3>
+                        <p>بدأت الغيبة الكبرى سنة 329 هـ بعد وفاة آخر السفراء الأربعة علي بن محمد السمري، واستمرت إلى يومنا هذا وستنتهي بظهور الإمام المهدي (عج) ليملأ الأرض قسطاً وعدلاً كما ملئت ظلماً وجوراً.</p>
+                        
+                        <h3><i class="fas fa-lightbulb"></i> حكمة الغيبة الكبرى</h3>
+                        <p>للغيبة الكبرى حكم عديدة منها:</p>
+                        <ul>
+                            <li><strong>اختبار المؤمنين:</strong> وتمييز الصادقين من غيرهم</li>
+                            <li><strong>الحفاظ على حياة الإمام:</strong> من أعدائه الذين يتربصون به</li>
+                            <li><strong>تدريب الأمة:</strong> على الاعتماد على الفقهاء والعلماء في غيبة المعصوم</li>
+                            <li><strong>إثبات الإيمان:</strong> أن نصر الله لا يكون بالجيوش والسلطان فقط بل بالإيمان والصبر</li>
+                        </ul>
+                        
+                        <div style="background: rgba(100, 255, 218, 0.1); border-right: 4px solid var(--secondary); padding: 20px; border-radius: 8px; margin: 20px 0;">
+                            <p style="display: flex; align-items: flex-start; gap: 15px; margin: 0; font-style: italic; color: var(--text-lighter);">
+                                <i class="fas fa-quote-right" style="color: var(--secondary);"></i>
+                                في زمن الغيبة الكبرى، أصبح المرجعية الدينية للفقهاء العدول الذين ينيط بهم الإمام (عج) أمور المسلمين، وهم نوابه العامون في عصر الغيبة.
+                            </p>
+                        </div>
+                        
+                        <h3><i class="fas fa-user-check"></i> التعامل مع الغيبة الكبرى</h3>
+                        <p>على المؤمنين في زمن الغيبة الكبرى أن يلتزموا بما يلي:</p>
+                        <ul>
+                            <li>الانتظار الحقيقي للفرج والدعاء بتعجيل الظهور</li>
+                            <li>التقوى والورع في زمن الفتن وانتشار المحرمات</li>
+                            <li>التعبد والدعاء بالفرج للإمام (عج) وقراءة الأدعية المأثورة</li>
+                            <li>الالتزام بتعاليم الفقهاء المراجع واتباع فتواهم</li>
+                        </ul>
+                    </div>
+                `
+            },
+            {
+                id: 'signs',
+                title: 'علامات الظهور',
+                icon: 'fas fa-exclamation-triangle',
+                description: 'العلامات الحتمية وغير الحتمية التي تسبق ظهور الإمام المهدي (عج) مع تفاصيل دقيقة عن كل علامة من المصادر المعتبرة',
+                modalContent: `
+                    <div class="modal-section">
+                        <h3><i class="fas fa-check-circle"></i> العلامات الحتمية للظهور</h3>
+                        <p>هي العلامات التي لابد من وقوعها قبل ظهور الإمام المهدي (عج):</p>
+                        <ul>
+                            <li><strong>خروج اليماني:</strong> وهو رجل من اليمن يدعو إلى الحق والإمام المهدي</li>
+                            <li><strong>خروج السفياني:</strong> وهو رجل من بني أمية يظهر في الشام ويقوم بأعمال طغيان</li>
+                            <li><strong>الصيحة السماوية:</strong> صوت من السماء ينادي باسم الإمام المهدي (عج)</li>
+                            <li><strong>خسف البيداء:</strong> اختفاء جيش السفياني في صحراء بين مكة والمدينة</li>
+                            <li><strong>قتل النفس الزكية:</strong> شاب من ذرية الإمام الحسين (ع) يقتل في مكة</li>
+                        </ul>
+                        
+                        <h3><i class="fas fa-exclamation-circle"></i> العلامات غير الحتمية</h3>
+                        <p>وهي علامات قد تقع وقد لا تقع، ومنها:</p>
+                        <ul>
+                            <li>اختلاف بني العباس في الملك</li>
+                            <li>خروج رايات سود من قبل المشرق</li>
+                            <li>فتنة تطول وتشمل العالم</li>
+                            <li>انتشار الظلم والجور في الأرض</li>
+                            <li>ارتفاع الشمس من مغربها</li>
+                        </ul>
+                        
+                        <div style="background: rgba(100, 255, 218, 0.1); border-right: 4px solid var(--secondary); padding: 20px; border-radius: 8px; margin: 20px 0;">
+                            <p style="display: flex; align-items: flex-start; gap: 15px; margin: 0; font-style: italic; color: var(--text-lighter);">
+                                <i class="fas fa-quote-right" style="color: var(--secondary);"></i>
+                                العلامات الحتمية هي علامات قريبة جداً من ظهور الإمام المهدي (عج)، أما العلامات غير الحتمية فقد تظهر في أزمنة متفرقة قبل ظهوره.
+                            </p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                id: 'justice-state',
+                title: 'دولة العدل العالمية',
+                icon: 'fas fa-globe-asia',
+                description: 'ملامح الدولة الموعودة التي يقيمها الإمام المهدي (عج) بعد ظهوره ونظام الحكم والعدالة الاجتماعية في عصره',
+                modalContent: `
+                    <div class="modal-section">
+                        <h3><i class="fas fa-university"></i> ملامح دولة الإمام المهدي (عج)</h3>
+                        <p>ستقوم دولة الإمام المهدي (عج) على أساس العدل والإحسان وستشمل العالم كله.</p>
+                        
+                        <h3><i class="fas fa-balance-scale"></i> الجوانب الاجتماعية</h3>
+                        <ul>
+                            <li>انتشار الأمن والاستقرار في جميع أنحاء العالم</li>
+                            <li>رفع الظلم والاضطهاد عن جميع المستضعفين</li>
+                            <li>تعميم الرخاء الاقتصادي وتوزيع الثروة بعدالة</li>
+                            <li>القضاء على الفقر والجهل والمرض</li>
+                        </ul>
+                        
+                        <h3><i class="fas fa-graduation-cap"></i> الجوانب العلمية والثقافية</h3>
+                        <ul>
+                            <li>انتشار العلم والمعرفة إلى أقصى درجة</li>
+                            <li>كشف جميع العلوم المخزونة عند أهل البيت (ع)</li>
+                            <li>ازدهار الثقافة الإلهية والقيم الأخلاقية</li>
+                            <li>تعميم الفهم الصحيح للدين والإيمان</li>
+                        </ul>
+                        
+                        <div style="background: rgba(100, 255, 218, 0.1); border-right: 4px solid var(--secondary); padding: 20px; border-radius: 8px; margin: 20px 0;">
+                            <p style="display: flex; align-items: flex-start; gap: 15px; margin: 0; font-style: italic; color: var(--text-lighter);">
+                                <i class="fas fa-quote-right" style="color: var(--secondary);"></i>
+                                ستكون دولة الإمام المهدي (عج) امتداداً لدولة جده رسول الله (ص) ولكنها ستشمل العالم كله، وتطبق الإسلام المحمدي الأصيل بقيادة الإمام المعصوم (ع).
+                            </p>
+                        </div>
+                        
+                        <h3><i class="fas fa-landmark"></i> الجوانب السياسية</h3>
+                        <ul>
+                            <li>قضاء على جميع الحكومات الجائرة والأنظمة الظالمة</li>
+                            <li>إقامة حكومة عالمية واحدة بقيادة الإمام المهدي (عج)</li>
+                            <li>تطبيق الشريعة الإسلامية بجميع أحكامها</li>
+                            <li>تحقيق العدالة الاجتماعية على مستوى العالم</li>
+                        </ul>
+                    </div>
+                `
+            },
+            {
+                id: 'duties',
+                title: 'المنتظرون وواجباتهم',
+                icon: 'fas fa-users',
+                description: 'واجبات الشيعة والمنتظرين للإمام المهدي (عج) في زمن الغيبة وكيفية الاستعداد لظهوره وعلامات المنتظر الحقيقي',
+                modalContent: `
+                    <div class="modal-section">
+                        <h3><i class="fas fa-tasks"></i> واجبات المنتظرين في زمن الغيبة</h3>
+                        <p>إن انتظار الفرج ليس حالة سلبية، بل هو حالة إيجابية تحمل معها واجبات عديدة منها:</p>
+                        
+                        <h3><i class="fas fa-user-shield"></i> الواجبات الفردية</h3>
+                        <ul>
+                            <li><strong>التقوى والورع:</strong> التحلي بالأخلاق الإسلامية والابتعاد عن المحرمات</li>
+                            <li><strong>الدعاء والمناجاة:</strong> الإكثار من الدعاء للإمام (عج) بالفرج، وقراءة الأدعية المأثورة</li>
+                            <li><strong>التعرف على الإمام:</strong> دراسة سيرة الإمام المهدي (عج) ومعرفة حقوقه</li>
+                            <li><strong>الصبر والثبات:</strong> الصبر على البلاء والثبات على الدين في زمن الفتن</li>
+                        </ul>
+                        
+                        <h3><i class="fas fa-hands-helping"></i> الواجبات الاجتماعية</h3>
+                        <ul>
+                            <li><strong>الأمر بالمعروف والنهي عن المنكر:</strong> حسب القدرة والاستطاعة</li>
+                            <li><strong>التعارف والتعاون:</strong> مع المؤمنين والمنتظرين للإمام (عج)</li>
+                            <li><strong>نشر ثقافة الانتظار:</strong> تعريف الآخرين بالإمام المهدي (عج) وعلامات ظهوره</li>
+                            <li><strong>التأهب والاستعداد:</strong> للقيام بدور عند ظهور الإمام (عج)</li>
+                        </ul>
+                        
+                        <div style="background: rgba(100, 255, 218, 0.1); border-right: 4px solid var(--secondary); padding: 20px; border-radius: 8px; margin: 20px 0;">
+                            <p style="display: flex; align-items: flex-start; gap: 15px; margin: 0; font-style: italic; color: var(--text-lighter);">
+                                <i class="fas fa-quote-right" style="color: var(--secondary);"></i>
+                                قال الإمام الصادق (ع): "من سره أن يكون من أصحاب القائم فلينتظر وليعمل بالورع ومحاسن الأخلاق وهو منتظر"
+                            </p>
+                        </div>
+                        
+                        <h3><i class="fas fa-user-check"></i> علامات المنتظر الحقيقي</h3>
+                        <ul>
+                            <li>الالتزام بالفرائض الدينية والعبادات</li>
+                            <li>الابتعاد عن الظلم والاعتداء على الآخرين</li>
+                            <li>التعاطف مع المستضعفين والوقوف إلى جانبهم</li>
+                            <li>الاستعداد للتضحية في سبيل إقامة دولة العدل</li>
+                            <li>التحلي بالصبر والأمل والتفاؤل بنصر الله</li>
+                        </ul>
+                    </div>
+                `
+            }
+        ];
+
+        const aboutFeatures = [
+            {
+                icon: 'fas fa-check-circle',
+                title: 'محتوى موثوق',
+                description: 'جميع المعلومات مأخوذة من مصادر دينية معتبرة'
+            },
+            {
+                icon: 'fas fa-laptop-code',
+                title: 'تصميم حديث',
+                description: 'واجهة مستخدم عصرية وتجربة تصفح سلسة'
+            },
+            {
+                icon: 'fas fa-mobile-alt',
+                title: 'متجاوب بالكامل',
+                description: 'يعمل على جميع الأجهزة بنفس الكفاءة'
+            },
+            {
+                icon: 'fas fa-sitemap',
+                title: 'منظم ومرتب',
+                description: 'محتوى منظم في أقسام متخصصة'
+            }
+        ];
+
+        const developerStats = [
+            {
+                icon: 'fas fa-code',
+                value: '50+',
+                label: 'مشروع مكتمل'
+            },
+            {
+                icon: 'fas fa-clock',
+                value: '5+',
+                label: 'سنوات خبرة'
+            },
+            {
+                icon: 'fas fa-heart',
+                value: '100%',
+                label: 'رضا العملاء'
+            }
+        ];
+
+        // DOM Elements
+        const categoriesGrid = document.getElementById('categories-grid');
+        const aboutFeaturesContainer = document.getElementById('about-features');
+        const developerStatsContainer = document.getElementById('developer-stats');
+        const footerSections = document.getElementById('footer-sections');
+        const currentYear = document.getElementById('current-year');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        const navLinksItems = document.querySelectorAll('.nav-link');
+        const modal = document.getElementById('modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalBody = document.getElementById('modal-body');
+        const closeModalBtn = document.getElementById('close-modal');
+
+        // Initialize Website
+        function initWebsite() {
+            // Set current year in footer
+            currentYear.textContent = new Date().getFullYear();
+            
+            // Load categories
+            loadCategories();
+            
+            // Load about features
+            loadAboutFeatures();
+            
+            // Load developer stats
+            loadDeveloperStats();
+            
+            // Load footer sections
+            loadFooterSections();
+            
+            // Initialize animations
+            initAnimations();
+            
+            // Initialize event listeners
+            initEventListeners();
+        }
+
+        // Load Categories
+        function loadCategories() {
+            categoriesData.forEach((category, index) => {
+                const categoryCard = document.createElement('div');
+                categoryCard.className = 'category-card';
+                categoryCard.setAttribute('data-modal', category.id);
+                
+                categoryCard.innerHTML = `
+                    <div class="category-icon">
+                        <i class="${category.icon}"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>${category.title}</h3>
+                        <p>${category.description}</p>
+                        <a href="#" class="category-btn open-modal" data-modal="${category.id}">
+                            عرض التفاصيل <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                `;
+                
+                // Add animation delay
+                categoryCard.style.animationDelay = `${index * 0.1}s`;
+                
+                categoriesGrid.appendChild(categoryCard);
+            });
+        }
+
+        // Load About Features
+        function loadAboutFeatures() {
+            aboutFeatures.forEach(feature => {
+                const featureElement = document.createElement('div');
+                featureElement.className = 'feature';
+                
+                featureElement.innerHTML = `
+                    <i class="${feature.icon}"></i>
+                    <div>
+                        <h4>${feature.title}</h4>
+                        <p>${feature.description}</p>
+                    </div>
+                `;
+                
+                aboutFeaturesContainer.appendChild(featureElement);
+            });
+        }
+
+        // Load Developer Stats
+        function loadDeveloperStats() {
+            developerStats.forEach(stat => {
+                const statElement = document.createElement('div');
+                statElement.className = 'stat';
+                
+                statElement.innerHTML = `
+                    <i class="${stat.icon}"></i>
+                    <h4>${stat.value}</h4>
+                    <p>${stat.label}</p>
+                `;
+                
+                developerStatsContainer.appendChild(statElement);
+            });
+        }
+
+        // Load Footer Sections
+        function loadFooterSections() {
+            categoriesData.forEach(category => {
+                const listItem = document.createElement('li');
+                listItem.innerHTML = `
+                    <a href="#" class="open-modal" data-modal="${category.id}">
+                        <i class="fas fa-arrow-left"></i> ${category.title}
+                    </a>
+                `;
+                footerSections.appendChild(listItem);
+            });
+        }
+
+        // Initialize Animations
+        function initAnimations() {
+            // Animate elements on scroll
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+            
+            // Observe category cards
+            document.querySelectorAll('.category-card').forEach(card => {
+                observer.observe(card);
+            });
+        }
+
+        // Initialize Event Listeners
+        function initEventListeners() {
+            // Mobile menu toggle
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            
+            // Close mobile menu when clicking a link
+            navLinksItems.forEach(link => {
+                link.addEventListener('click', closeMobileMenu);
+            });
+            
+            // Active nav link on scroll
+            window.addEventListener('scroll', setActiveNavLink);
+            
+            // Modal events
+            document.addEventListener('click', function(e) {
+                if (e.target.closest('.open-modal')) {
+                    e.preventDefault();
+                    const modalId = e.target.closest('.open-modal').getAttribute('data-modal');
+                    openModal(modalId);
+                }
+            });
+            
+            closeModalBtn.addEventListener('click', closeModal);
+            
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    closeModal();
+                }
+            });
+            
+            // Keyboard support for modal
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && modal.style.display === 'block') {
+                    closeModal();
+                }
+            });
+            
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        }
+
+        // Close Mobile Menu
+        function closeMobileMenu() {
+            navLinks.classList.remove('active');
+            mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+        }
+
+        // Set Active Nav Link on Scroll
+        function setActiveNavLink() {
+            const sections = document.querySelectorAll('section[id]');
+            const scrollY = window.pageYOffset;
+            
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 150;
+                const sectionId = section.getAttribute('id');
+                const navLink = document.querySelector(`.nav-link[href="#${sectionId}"]`);
+                
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    navLinksItems.forEach(link => link.classList.remove('active'));
+                    if (navLink) navLink.classList.add('active');
+                }
+            });
+        }
+
+        // Open Modal
+        function openModal(modalId) {
+            const category = categoriesData.find(cat => cat.id === modalId);
+            
+            if (category) {
+                modalTitle.textContent = category.title;
+                modalBody.innerHTML = category.modalContent;
+                
+                modal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            } else {
+                modalTitle.textContent = 'القسم قيد التطوير';
+                modalBody.innerHTML = '<p>هذا القسم قيد التطوير حالياً وسيتم إضافة المحتوى الكامل قريباً. شكراً لتفهمك.</p>';
+                modal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        // Close Modal
+        function closeModal() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Initialize website when DOM is loaded
+        document.addEventListener('DOMContentLoaded', initWebsite);
+    </script>
+</body>
+</html>
